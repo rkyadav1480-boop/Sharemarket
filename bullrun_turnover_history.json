@@ -9711,5 +9711,122 @@
             "stock": "DELHIVERY",
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:DELHIVERY"
         }
+    ],
+    "03-12-2026": [
+        {
+            "no": 1,
+            "stock": "RELIANCE",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:RELIANCE"
+        },
+        {
+            "no": 2,
+            "stock": "SBIN",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:SBIN"
+        },
+        {
+            "no": 3,
+            "stock": "TCS",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:TCS"
+        },
+        {
+            "no": 4,
+            "stock": "M&M",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:M&M"
+        },
+        {
+            "no": 5,
+            "stock": "HCLTECH",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:HCLTECH"
+        },
+        {
+            "no": 6,
+            "stock": "SUNPHARMA",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:SUNPHARMA"
+        },
+        {
+            "no": 7,
+            "stock": "LT",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:LT"
+        },
+        {
+            "no": 8,
+            "stock": "MARUTI",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:MARUTI"
+        },
+        {
+            "no": 9,
+            "stock": "ITC",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ITC"
+        },
+        {
+            "no": 10,
+            "stock": "HEROMOTOCO",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:HEROMOTOCO"
+        },
+        {
+            "no": 11,
+            "stock": "TATACONSUM",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:TATACONSUM"
+        },
+        {
+            "no": 12,
+            "stock": "CDSL",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:CDSL"
+        },
+        {
+            "no": 13,
+            "stock": "CIPLA",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:CIPLA"
+        },
+        {
+            "no": 14,
+            "stock": "BANKBARODA",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:BANKBARODA"
+        },
+        {
+            "no": 15,
+            "stock": "CHOLAFIN",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:CHOLAFIN"
+        },
+        {
+            "no": 16,
+            "stock": "MAXHEALTH",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:MAXHEALTH"
+        },
+        {
+            "no": 17,
+            "stock": "ULTRACEMCO",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ULTRACEMCO"
+        },
+        {
+            "no": 18,
+            "stock": "HDFCAMC",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:HDFCAMC"
+        },
+        {
+            "no": 19,
+            "stock": "PIDILITIND",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:PIDILITIND"
+        },
+        {
+            "no": 20,
+            "stock": "UNITDSPR",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:UNITDSPR"
+        },
+        {
+            "no": 21,
+            "stock": "INDIANB",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:INDIANB"
+        },
+        {
+            "no": 22,
+            "stock": "MOLBIO",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:MOLBIO"
+        },
+        {
+            "no": 23,
+            "stock": "DELHIVERY",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:DELHIVERY"
+        }
     ]
 }
