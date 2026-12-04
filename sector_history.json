@@ -1,26 +1,4 @@
 {
-  "2026-11-03": {
-    "FMCG": "positive",
-    "Building Mat": "positive",
-    "Realty": "positive",
-    "NBFC": "positive",
-    "Auto": "positive",
-    "Consumer": "positive",
-    "Chemicals": "positive",
-    "Others": "positive",
-    "Hospitality": "positive",
-    "Pharma": "neutral",
-    "Cap Goods": "neutral",
-    "Infra": "neutral",
-    "Telecom": "neutral",
-    "Banking": "neutral",
-    "Metals": "neutral",
-    "IT": "neutral",
-    "Diversified": "neutral",
-    "Media": "neutral",
-    "Industrial": "negative",
-    "Energy": "negative"
-  },
   "2026-11-04": {
     "Media": "positive",
     "Metals": "positive",
@@ -372,5 +350,27 @@
     "Banking": "negative",
     "Diversified": "negative",
     "Hospitality": "negative"
+  },
+  "2026-12-04": {
+    "Banking": "positive",
+    "IT": "positive",
+    "Diversified": "neutral",
+    "FMCG": "neutral",
+    "Industrial": "neutral",
+    "Media": "neutral",
+    "Others": "neutral",
+    "Chemicals": "neutral",
+    "Infra": "neutral",
+    "Auto": "neutral",
+    "Energy": "neutral",
+    "Realty": "negative",
+    "Pharma": "negative",
+    "Hospitality": "negative",
+    "NBFC": "negative",
+    "Consumer": "negative",
+    "Metals": "negative",
+    "Telecom": "negative",
+    "Cap Goods": "negative",
+    "Building Mat": "negative"
   }
 }
