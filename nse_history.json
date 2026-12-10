@@ -1,37 +1,4 @@
 {
-  "2026-11-09": [
-    "DATAPATTNS",
-    "IREDA",
-    "GLAXO",
-    "UNIONBANK",
-    "SANSERA",
-    "GLAND",
-    "IRB",
-    "SAILIFE",
-    "PNB",
-    "EXIDEIND",
-    "EMAMILTD",
-    "AEGISLOG",
-    "BANKINDIA",
-    "BANKBARODA",
-    "NCC",
-    "INDIANB",
-    "COCHINSHIP",
-    "DIVISLAB",
-    "GRAPHITE",
-    "CANBK",
-    "IRFC",
-    "PGEL",
-    "RVNL",
-    "BDL",
-    "LAURUSLABS",
-    "HUDCO",
-    "MANKIND",
-    "HAVELLS",
-    "KALYANKJIL",
-    "VOLTAS",
-    "J&KBANK"
-  ],
   "2026-11-11": [
     "FACT",
     "KALYANKJIL",
@@ -677,5 +644,18 @@
     "BANKINDIA",
     "FLUOROCHEM",
     "APLAPOLLO"
+  ],
+  "2026-12-10": [
+    "TRIDENT",
+    "KEC",
+    "AAVAS",
+    "SWIGGY",
+    "CENTRALBK",
+    "CGCL",
+    "IOB",
+    "MMTC",
+    "BAJAJHLDNG",
+    "SUNDARMFIN",
+    "LLOYDSME"
   ]
 }
