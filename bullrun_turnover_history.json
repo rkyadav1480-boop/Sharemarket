@@ -10883,5 +10883,102 @@
             "stock": "NHPC",
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:NHPC"
         }
+    ],
+    "15-12-2026": [
+        {
+            "no": 1,
+            "stock": "SBIN",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:SBIN"
+        },
+        {
+            "no": 2,
+            "stock": "LT",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:LT"
+        },
+        {
+            "no": 3,
+            "stock": "CDSL",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:CDSL"
+        },
+        {
+            "no": 4,
+            "stock": "MARUTI",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:MARUTI"
+        },
+        {
+            "no": 5,
+            "stock": "ITC",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ITC"
+        },
+        {
+            "no": 6,
+            "stock": "ULTRACEMCO",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ULTRACEMCO"
+        },
+        {
+            "no": 7,
+            "stock": "MPHASIS",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:MPHASIS"
+        },
+        {
+            "no": 8,
+            "stock": "SUNPHARMA",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:SUNPHARMA"
+        },
+        {
+            "no": 9,
+            "stock": "MAXHEALTH",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:MAXHEALTH"
+        },
+        {
+            "no": 10,
+            "stock": "HINDUNILVR",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:HINDUNILVR"
+        },
+        {
+            "no": 11,
+            "stock": "ENRIN",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ENRIN"
+        },
+        {
+            "no": 12,
+            "stock": "IOC",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:IOC"
+        },
+        {
+            "no": 13,
+            "stock": "ASIANPAINT",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ASIANPAINT"
+        },
+        {
+            "no": 14,
+            "stock": "IDFCFIRSTB",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:IDFCFIRSTB"
+        },
+        {
+            "no": 15,
+            "stock": "CHOICEIN",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:CHOICEIN"
+        },
+        {
+            "no": 16,
+            "stock": "TATACONSUM",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:TATACONSUM"
+        },
+        {
+            "no": 17,
+            "stock": "ABB",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ABB"
+        },
+        {
+            "no": 18,
+            "stock": "HDFCAMC",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:HDFCAMC"
+        },
+        {
+            "no": 19,
+            "stock": "INDIANB",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:INDIANB"
+        }
     ]
 }
