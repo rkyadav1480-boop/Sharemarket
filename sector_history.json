@@ -373,5 +373,27 @@
     "Diversified": "negative",
     "Media": "negative",
     "IT": "negative"
+  },
+  "2026-12-18": {
+    "Metals": "positive",
+    "Hospitality": "positive",
+    "Pharma": "positive",
+    "IT": "positive",
+    "Banking": "positive",
+    "Building Mat": "positive",
+    "Diversified": "positive",
+    "Industrial": "positive",
+    "Chemicals": "neutral",
+    "Others": "neutral",
+    "NBFC": "neutral",
+    "FMCG": "neutral",
+    "Auto": "neutral",
+    "Infra": "neutral",
+    "Cap Goods": "neutral",
+    "Energy": "neutral",
+    "Consumer": "neutral",
+    "Telecom": "negative",
+    "Media": "negative",
+    "Realty": "negative"
   }
 }
