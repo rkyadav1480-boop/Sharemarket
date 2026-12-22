@@ -11547,5 +11547,92 @@
             "stock": "TATACONSUM",
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:TATACONSUM"
         }
+    ],
+    "22-12-2026": [
+        {
+            "no": 1,
+            "stock": "SBIN",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:SBIN"
+        },
+        {
+            "no": 2,
+            "stock": "TCS",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:TCS"
+        },
+        {
+            "no": 3,
+            "stock": "LT",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:LT"
+        },
+        {
+            "no": 4,
+            "stock": "SOLARINDS",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:SOLARINDS"
+        },
+        {
+            "no": 5,
+            "stock": "BEL",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:BEL"
+        },
+        {
+            "no": 6,
+            "stock": "BAJFINANCE",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:BAJFINANCE"
+        },
+        {
+            "no": 7,
+            "stock": "ITC",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ITC"
+        },
+        {
+            "no": 8,
+            "stock": "M&M",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:M&M"
+        },
+        {
+            "no": 9,
+            "stock": "INDUSINDBK",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:INDUSINDBK"
+        },
+        {
+            "no": 10,
+            "stock": "MARUTI",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:MARUTI"
+        },
+        {
+            "no": 11,
+            "stock": "HDFCAMC",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:HDFCAMC"
+        },
+        {
+            "no": 12,
+            "stock": "HINDUNILVR",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:HINDUNILVR"
+        },
+        {
+            "no": 13,
+            "stock": "IOC",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:IOC"
+        },
+        {
+            "no": 14,
+            "stock": "ABB",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ABB"
+        },
+        {
+            "no": 15,
+            "stock": "ENRIN",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ENRIN"
+        },
+        {
+            "no": 16,
+            "stock": "PIDILITIND",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:PIDILITIND"
+        },
+        {
+            "no": 17,
+            "stock": "CDSL",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:CDSL"
+        }
     ]
 }
