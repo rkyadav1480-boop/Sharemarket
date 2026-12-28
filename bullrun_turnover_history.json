@@ -12049,5 +12049,77 @@
             "stock": "COROMANDEL",
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:COROMANDEL"
         }
+    ],
+    "28-12-2026": [
+        {
+            "no": 1,
+            "stock": "BEL",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:BEL"
+        },
+        {
+            "no": 2,
+            "stock": "SBIN",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:SBIN"
+        },
+        {
+            "no": 3,
+            "stock": "M&M",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:M&M"
+        },
+        {
+            "no": 4,
+            "stock": "INDUSINDBK",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:INDUSINDBK"
+        },
+        {
+            "no": 5,
+            "stock": "LT",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:LT"
+        },
+        {
+            "no": 6,
+            "stock": "ITC",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ITC"
+        },
+        {
+            "no": 7,
+            "stock": "BAJFINANCE",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:BAJFINANCE"
+        },
+        {
+            "no": 8,
+            "stock": "HINDUNILVR",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:HINDUNILVR"
+        },
+        {
+            "no": 9,
+            "stock": "FORTIS",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:FORTIS"
+        },
+        {
+            "no": 10,
+            "stock": "BIOCON",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:BIOCON"
+        },
+        {
+            "no": 11,
+            "stock": "HDFCAMC",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:HDFCAMC"
+        },
+        {
+            "no": 12,
+            "stock": "IOC",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:IOC"
+        },
+        {
+            "no": 13,
+            "stock": "ABB",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ABB"
+        },
+        {
+            "no": 14,
+            "stock": "COROMANDEL",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:COROMANDEL"
+        }
     ]
 }
