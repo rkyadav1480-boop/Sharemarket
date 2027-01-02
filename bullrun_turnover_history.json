@@ -12364,5 +12364,52 @@
             "stock": "ENRIN",
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ENRIN"
         }
+    ],
+    "02-01-2027": [
+        {
+            "no": 1,
+            "stock": "HDFCBANK",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:HDFCBANK"
+        },
+        {
+            "no": 2,
+            "stock": "M&M",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:M&M"
+        },
+        {
+            "no": 3,
+            "stock": "LT",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:LT"
+        },
+        {
+            "no": 4,
+            "stock": "IOC",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:IOC"
+        },
+        {
+            "no": 5,
+            "stock": "BLS",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:BLS"
+        },
+        {
+            "no": 6,
+            "stock": "INDUSINDBK",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:INDUSINDBK"
+        },
+        {
+            "no": 7,
+            "stock": "HINDPETRO",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:HINDPETRO"
+        },
+        {
+            "no": 8,
+            "stock": "APOLLOTYRE",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:APOLLOTYRE"
+        },
+        {
+            "no": 9,
+            "stock": "HDFCAMC",
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:HDFCAMC"
+        }
     ]
 }
